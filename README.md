@@ -24,7 +24,17 @@ caption augmentation and TTA, achieving **third** place on the official leaderbo
 **0.7397**.
 
 ## 📝 Dataset
-Before proceeding please ensure required datasets are downloaded and placed inside the **_datasets_** directory.
+Before proceeding please ensure required datasets are downloaded and placed inside the **_datasets_** directory, structured as follows:
+
+```bash
+./datasets
+├── train_images/
+├── val_images/
+├── test_images/
+├── train.csv
+├── val.csv
+├── index_text_test.csv
+```
 
 You can download the datasets for Subtask A from Google Drive. More details are provided in [chipsal26-memes](https://github.com/therealthapa/chipsal26-memes?tab=readme-ov-file) repository.
 
