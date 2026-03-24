@@ -1,6 +1,6 @@
 <div align="center">
 <p align="center">
-  <img src="./fig/pipeline.png"/>
+  <img src="./fig/pipeline.png" height=400 width=700/>
 </p>
 </div>
 <div align="center">
