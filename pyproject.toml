@@ -1,0 +1,13 @@
+[project]
+name = "lrec-chipsal-2026"
+version = "0.1.0"
+description = "Chipsal 2026 Subtask-A: Multi-Modal Hate Speech Detection"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "evaluate>=0.4.6",
+    "scikit-learn>=1.8.0",
+    "torch>=2.11.0",
+    "transformers==4.57.6",
+]
