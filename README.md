@@ -11,17 +11,7 @@
 _Accepted at **CHiPSAL 2026**,  the Second Workshop on Challenges in Processing South Asian Languages, to be held as part of the 15th **Biennial Language Resources and Evaluation Conference (LREC 2026)**_
 
 ## Abstract
->This paper explores hate speech detection in Nepali memes, a Devanagari-script language, for Subtask A of the
-Shared Task on Multimodal Understanding in Low-Resource Nepali Memes at CHiPSAL 2026. Detecting hateful
-content in memes is particularly challenging due to the combination of images, text, and emojis used to portray humor,
-satire, or sociopolitical commentary, as well as the low-resource nature of the Nepali language. We investigate a
-range of unimodal and multimodal modeling strategies, including text-only, vision-text, and caption-based approaches.
-For the latter, the Gemini family of models (Gemini 2.X and Gemini 3.X) was used to generate contextually rich
-captions. Caption-based modeling leverages stochastic caption augmentation to address class imbalance and
-Test-Time Augmentation (TTA) to reduce prediction variance and improve model robustness. The best-performing
-system fine-tunes an encoder-only transformer model, RoBERTa-base, on the generated captions using stochastic
-caption augmentation and TTA, achieving **third** place on the official leaderboard with a macro-averaged F1-score of
-**0.7397**.
+>UPDATING...
 
 ## 📝 Dataset
 Before proceeding please ensure required datasets are downloaded and placed inside the **_datasets_** directory, structured as follows:
